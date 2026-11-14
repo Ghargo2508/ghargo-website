@@ -2,337 +2,1186 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GharGo: Find your PG in Guwahati · Launching soon</title>
-<meta name="description" content="GharGo is launching soon in Guwahati. Verified PGs, rooms and flats near your college. Shortlist, plan up to 8 visits in one day, and book every visit for free.">
-<meta name="theme-color" content="#063341">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GharGo — PG dhundo, easy. | Guwahati</title>
+<meta name="description" content="GharGo: Guwahati ke team-verified PGs, rooms aur flats — 44 zones, room-wise rent, vacant beds aur visit booking. Students ke liye soft launch 18 January 2027.">
 <link rel="canonical" href="https://ghargo.in/">
+<meta name="theme-color" content="#04222C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GharGo — PG dhundo, easy.">
+<meta property="og:description" content="Guwahati ke team-verified PGs, zone-wise. Launching 18 January 2027.">
+<meta property="og:url" content="https://ghargo.in/">
+<meta property="og:image" content="https://ghargo.in/ghargo-share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/ghargo-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="GharGo">
-<meta property="og:title" content="GharGo: Find your PG in Guwahati">
-<meta property="og:description" content="Launching soon. Verified PGs, rooms and flats. Book visits for free.">
-<meta property="og:url" content="https://ghargo.in/">
-<meta property="og:image" content="https://ghargo.in/ghargo-share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GharGo: Find your PG in Guwahati. Launching soon.">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Hind:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-/* GharGo coming soon page (ghargo.in on GitHub Pages). Batch 8. Navy + orange like the app. */
 :root{
-  --nv:#063341; --nv2:#0F4B60; --or:#FA6020; --btn:#CC4A0E; --btnh:#B5410C;
-  --tx:#0B2530; --mu:#5B7078; --bg:#F3F6F7; --sf:#FFFFFF; --ln:rgba(6,51,65,.09);
-  --ok:#0D7552; --oksoft:#DCF2E8; --orsoft:#FFE7DC; --orfg:#B9400C; --tag:#E3EDF0;
-  --hmu:#C9DAE0; --f-d:"Poppins","Segoe UI",system-ui,sans-serif; --f-b:"Hind","Segoe UI",system-ui,sans-serif;
+  --navy:#063341; --navy-2:#0B4558; --navy-deep:#04222C; --navy-ink:#021820;
+  --orange:#FA6020; --orange-2:#FF8A50; --orange-soft:#FFE8DC; --orange-text:#B83F0B;
+  --cream:#FFF8F2; --surface:#FFFFFF; --ink:#0B1F26; --muted:#4A6470; --line:#E6DDD5;
+  --on-dark:#FFFFFF; --on-dark-muted:#B9CDD4; --green:#0F7B4F; --green-soft:#DDF5EA;
+  --r-sm:10px; --r:16px; --r-lg:24px; --r-xl:32px;
+  --shadow:0 1px 2px rgba(4,34,44,.06),0 8px 24px rgba(4,34,44,.08);
+  --shadow-lg:0 2px 6px rgba(4,34,44,.10),0 24px 60px rgba(4,34,44,.22);
+  --ease-out:cubic-bezier(.22,1,.36,1); --spring:cubic-bezier(.34,1.56,.64,1);
+  --font-d:'Bricolage Grotesque',system-ui,sans-serif; --font-b:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--f-b);-webkit-text-size-adjust:100%}
-img{max-width:100%;display:block}
-a{color:var(--nv)}a:hover{color:var(--btn)}
-h1,h2,h3{font-family:var(--f-d);margin:0;text-wrap:balance}
-:focus-visible{outline:2px solid var(--or);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--nv);padding:8px 14px;border-radius:10px;z-index:10}
-.skip:focus{left:8px}
-svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;overflow-x:clip}
+body{margin:0;font-family:var(--font-b);font-size:16px;line-height:1.6;color:var(--ink);background:var(--cream);overflow-x:hidden;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+h1,h2,h3,h4{font-family:var(--font-d);line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--orange);color:var(--navy-ink);padding:10px 16px;border-radius:10px;font-weight:700;z-index:1000;text-decoration:none}
+.skip:focus{top:12px}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-sm{width:16px;height:16px}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;background:var(--btn);color:#fff;text-decoration:none;font:600 16px var(--f-d);border:0;cursor:pointer;touch-action:manipulation;transition:transform .15s ease,background-color .15s ease}
-.btn:hover{background:var(--btnh);color:#fff;transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font-weight:700;font-size:16px;text-decoration:none;transition:transform .18s var(--ease-out),box-shadow .2s,background .2s;white-space:nowrap}
 .btn:active{transform:scale(.97)}
-.btn.lt{background:#fff;color:var(--nv)}.btn.lt:hover{background:#EEF3F5;color:var(--nv)}
-.btn.ol{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}.btn.ol:hover{background:rgba(255,255,255,.08)}
+.btn-primary{background:var(--orange);color:var(--navy-ink);box-shadow:0 8px 24px rgba(250,96,32,.35)}
+.btn-primary:hover{background:var(--orange-2);box-shadow:0 10px 30px rgba(250,96,32,.45)}
+.btn-ghost{background:rgba(255,255,255,.08);color:var(--on-dark);border:1.5px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-line{background:transparent;border:1.5px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
 
-/* header + hero */
-.top{background:var(--nv);color:#fff;overflow:hidden}
-.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
-.brand{display:inline-flex;min-height:44px;align-items:center}
-.brand img{height:44px;width:auto}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font:500 15px var(--f-d)}
-.links a{color:#D5E3E8;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.links a:hover{color:#fff}
-.links .btn{color:#fff}
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:40px;padding-bottom:96px}
-.hero .txt{flex:1 1 460px;min-width:0}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
-.pill{display:inline-flex;align-items:center;gap:8px;margin:0;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font:500 14px var(--f-d);color:#FFD2BD}
-.pill svg.i{width:16px;height:16px}
-.pill.soon{background:var(--or);border-color:var(--or);color:#fff;font-weight:600}
-.dot{position:relative;width:8px;height:8px;border-radius:50%;background:#fff}
-.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#fff;animation:ping 1.8s ease-out infinite}
-@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.6);opacity:0}}
-.hero h1{font-size:clamp(40px,5.4vw,66px);line-height:1.08;letter-spacing:-1.2px;font-weight:700}
-.hero h1 span{color:var(--or)}
-.lead{margin:22px 0 0;max-width:520px;font-size:19px;color:var(--hmu)}
-.lead b{color:#fff;font-weight:600}
-.cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.cta .btn{min-height:56px;padding:0 26px;font-size:17px}
-.ticks{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font:500 15px var(--f-d);color:#E4EEF1}
-.ticks li{display:flex;align-items:center;gap:8px}
-.ticks svg.i{width:18px;height:18px;color:#5FD3A4;stroke-width:2.4}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(4,34,44,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:68px}
+.brand{display:flex;flex:none;align-items:center;text-decoration:none;--ink:#fff;--hole:var(--navy-deep)}
+.brand svg{width:132px;height:35px;max-width:none}
+.city{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px 0 10px;border-radius:999px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;font-weight:700;font-size:14px}
+.city:hover{background:rgba(255,255,255,.14)}
+.city .ic{width:16px;height:16px;color:var(--orange)}
+.nav{display:none;margin-left:auto;gap:4px}
+.nav a{color:var(--on-dark-muted);text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:10px}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.top-cta{margin-left:auto;display:flex;gap:8px}
+.top-cta .btn{min-height:42px;padding:0 16px;font-size:15px}
+.top-cta .btn-primary{display:none}
+@media(min-width:960px){.nav{display:flex}.top-cta{margin-left:8px}.top-cta .btn-primary{display:inline-flex}}
 
-/* 3D city (CSS only, no library) */
-.city{flex:1 1 440px;min-width:0;position:relative;height:520px}
-.glow{position:absolute;left:50%;top:50%;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(250,96,32,.22),rgba(6,51,65,0) 65%)}
-.stage{position:absolute;left:50%;top:52%;width:0;height:0;perspective:1400px}
-.ground{position:absolute;left:-210px;top:-210px;width:420px;height:420px;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-40deg);animation:turn 40s linear infinite}
-@keyframes turn{0%,100%{transform:rotateX(58deg) rotateZ(-40deg)}50%{transform:rotateX(58deg) rotateZ(-28deg)}}
-.ground>.tile{position:absolute;inset:0;border-radius:34px;background:var(--nv2);box-shadow:0 0 0 10px rgba(255,255,255,.05)}
-.road{position:absolute;background:#2A6276}
-.road.h{left:0;right:0;top:296px;height:26px}
-.road.v{top:0;bottom:0;left:118px;width:22px}
-.lane{position:absolute;left:0;right:0;top:307px;height:3px;background:repeating-linear-gradient(90deg,#8FB3C0 0 14px,transparent 14px 28px)}
-.tree{position:absolute;border-radius:50%;background:#2F8F6A}
-.tree.t1{left:330px;top:336px;width:46px;height:46px}
-.tree.t2{left:30px;top:36px;width:56px;height:56px}
-.tree.t3{left:60px;top:70px;width:34px;height:34px;background:#3BA57C}
-.bld{position:absolute;transform-style:preserve-3d}
-.bld .fr,.bld .sd,.bld .rf{position:absolute}
-.bld .fr{left:0;transform-origin:bottom center;transform:rotateX(-90deg)}
-.bld .sd{left:0;top:0;transform-origin:left center;transform:rotateY(-90deg)}
-.win{border-radius:4px;background:#FFB58F}
-.b1{left:170px;top:150px;width:130px;height:110px}
-.b1 .fr{top:15px;width:130px;height:95px;background:#F4F8F9;display:flex;justify-content:space-around;align-items:center;padding:0 10px}
-.b1 .fr .win{width:24px;height:30px}
-.b1 .fr .door{width:26px;height:46px;margin-top:30px;border-radius:4px 4px 0 0;background:var(--nv)}
-.b1 .sd{width:95px;height:110px;background:#C3D4DA;display:flex;flex-direction:column;justify-content:space-around;align-items:center}
-.b1 .sd .win{width:28px;height:22px;background:#F2A27E}
-.b1 .rf{left:-7px;top:-7px;width:144px;height:124px;transform:translateZ(95px);background:var(--or);border-radius:6px}
-.pinpost{position:absolute;left:34px;top:26px;width:0;height:0;transform-style:preserve-3d;transform:translateZ(95px) rotateZ(40deg)}
-.pinup{position:absolute;left:-36px;top:-96px;width:72px;height:96px;transform-origin:bottom center;transform:rotateX(-90deg)}
-.pinup img{width:72px;height:94px;animation:bob 2.6s ease-in-out infinite;filter:drop-shadow(0 6px 6px rgba(0,0,0,.25))}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-.b2{left:30px;top:214px;width:72px;height:66px}
-.b2 .fr{top:10px;width:72px;height:56px;background:#DCE7EB;display:flex;gap:10px;justify-content:center;align-items:center}
-.b2 .fr .win{width:16px;height:16px;border-radius:3px}
-.b2 .sd{width:56px;height:66px;background:#A9C0C8}
-.b2 .rf{left:0;top:0;width:72px;height:66px;transform:translateZ(56px);background:#fff}
-.b3{left:300px;top:40px;width:70px;height:64px}
-.b3 .fr{top:-82px;width:70px;height:146px;background:#1F6680;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 10px}
-.b3 .fr i{border-radius:2px;background:#7FA9B8}.b3 .fr i:nth-child(odd){background:#FFB58F}
-.b3 .sd{width:146px;height:64px;background:#154F63}
-.b3 .rf{left:0;top:0;width:70px;height:64px;transform:translateZ(146px);background:#2C7A96}
-.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:#fff;color:var(--tx);box-shadow:0 20px 40px -18px rgba(0,0,0,.5);animation:fl 5s ease-in-out infinite}
-.float.f2{animation-duration:6s;animation-delay:-2s}
-@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.float .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:12px}
-.float b{display:block;font:600 15px var(--f-d);line-height:1.25}
-.float span span{font-size:13px;color:var(--mu)}
-.fa{right:0;bottom:96px}.fa .ic{background:var(--oksoft);color:var(--ok)}
-.fb{right:0;top:96px}.fb .ic{background:var(--orsoft);color:var(--orfg)}
-.fc{left:10%;bottom:40px}.fc .ic{background:var(--tag);color:var(--nv)}.fc .g{color:var(--ok);font-weight:600}
+/* hero */
+.hero{position:relative;background:var(--navy-deep);color:var(--on-dark);overflow:hidden;padding:44px 0 84px}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.orb.o1{width:420px;height:420px;background:rgba(250,96,32,.35);right:-120px;top:-80px}
+.orb.o2{width:360px;height:360px;background:rgba(11,69,88,.9);left:-140px;bottom:-140px}
+.hero .wrap{position:relative;display:grid;gap:44px}
+@media(min-width:960px){.hero{padding:72px 0 110px}.hero .wrap{grid-template-columns:1.08fr .92fr;align-items:center}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;background:rgba(250,96,32,.14);border:1px solid rgba(250,96,32,.35);color:#FFD2BD;font-size:14px;font-weight:700}
+.pill .dot{width:22px;height:22px;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.pill .dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--navy-ink);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.6}}
+.hero h1{font-size:clamp(46px,9vw,84px);font-weight:800;margin:20px 0 18px}
+.hero h1 .u{position:relative;color:var(--orange);white-space:nowrap}
+.hero h1 .u svg{position:absolute;left:0;right:0;bottom:-10px;width:100%;height:16px;color:var(--orange)}
+.squiggle path{stroke-dasharray:240;stroke-dashoffset:240;animation:draw 1.1s .5s var(--ease-out) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lead{font-size:clamp(17px,2.2vw,19px);color:var(--on-dark-muted);max-width:560px}
+.lead b{color:#fff;font-weight:700}
+
+/* search */
+.search{margin-top:28px;background:var(--surface);color:var(--ink);border-radius:var(--r-lg);padding:14px;box-shadow:var(--shadow-lg);display:grid;gap:10px}
+@media(min-width:640px){.search{grid-template-columns:1.4fr 1fr 1fr auto;align-items:end;padding:12px 12px 12px 18px;border-radius:28px}}
+.field label{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:2px 0 2px 2px}
+.field select{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23063341' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;padding:0 36px 0 12px;font:inherit;font-weight:500;color:var(--ink);appearance:none;-webkit-appearance:none}
+@media(min-width:640px){.field select{border-color:transparent;background-color:var(--cream)}}
+.field select:hover{border-color:var(--navy)}
+.search .btn{min-height:52px;width:100%}
+@media(min-width:640px){.search .btn{width:auto;padding:0 26px}}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.quick span{font-size:14px;color:var(--on-dark-muted);margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:700;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;transition:background .2s,transform .18s}
+.chip:hover{background:rgba(255,255,255,.16)}
+.chip:active{transform:scale(.96)}
+
+/* 3D card stack */
+.stage{position:relative;height:440px;perspective:1300px}
+@media(min-width:960px){.stage{height:520px}}
+.stack{position:absolute;inset:0;transform-style:preserve-3d}
+.pg{position:absolute;left:50%;top:50%;width:min(300px,78vw);margin-left:calc(min(300px,78vw) / -2);margin-top:-190px;background:#fff;color:var(--ink);border-radius:22px;box-shadow:var(--shadow-lg);overflow:hidden;transition:transform .9s var(--ease-out),opacity .9s var(--ease-out),filter .9s;will-change:transform}
+@media(min-width:960px){.pg{width:320px;margin-left:-160px;margin-top:-210px}}
+.pg[data-pos="0"]{transform:translate3d(0,0,80px) rotateY(-10deg) rotateX(4deg);z-index:4;opacity:1}
+.pg[data-pos="1"]{transform:translate3d(70px,-26px,0) rotateY(-18deg) rotateX(4deg) scale(.92);z-index:3;opacity:.85;filter:brightness(.92)}
+.pg[data-pos="2"]{transform:translate3d(130px,-50px,-80px) rotateY(-24deg) rotateX(4deg) scale(.84);z-index:2;opacity:.55;filter:brightness(.85)}
+.pg[data-pos="3"]{transform:translate3d(-90px,40px,-60px) rotateY(-4deg) scale(.86);z-index:1;opacity:0}
+.pg-photo{position:relative;height:178px}
+.pg-photo>svg{width:100%;height:100%}
+.tag{position:absolute;display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;line-height:1}
+.tag.ver{left:12px;top:12px;background:var(--green-soft);color:var(--green)}
+.tag.sample{right:12px;top:12px;background:rgba(2,24,32,.78);color:#fff;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+.tag.gen{left:12px;bottom:12px;background:#fff;color:var(--navy)}
+.pg-body{padding:16px 18px 18px}
+.pg-body h3{font-size:20px}
+.pg-loc{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:14px;margin-top:4px}
+.pg-loc .ic{width:15px;height:15px;color:var(--orange)}
+.pg-row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;gap:8px}
+.price small{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.price b{font-family:var(--font-d);font-size:24px;font-variant-numeric:tabular-nums}
+.price b span{font-size:14px;color:var(--muted);font-family:var(--font-b);font-weight:500}
+.beds{display:inline-flex;align-items:center;gap:6px;background:var(--orange-soft);color:var(--orange-text);font-weight:700;font-size:13px;padding:7px 11px;border-radius:999px}
+.amen{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.amen span{font-size:12px;font-weight:700;color:var(--navy);background:#EEF4F6;padding:4px 9px;border-radius:8px}
+.float-chip{position:absolute;z-index:6;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.96);color:var(--ink);padding:10px 14px;border-radius:14px;box-shadow:var(--shadow-lg);font-size:14px;font-weight:700;animation:bob 5s ease-in-out infinite}
+.float-chip .ic{color:var(--green)}
+.fc1{left:0;top:30px}
+.fc2{right:0;bottom:40px;animation-delay:-2.5s}
+.fc2 .ic{color:var(--orange)}
+@media(max-width:959px){.stage{height:490px}.float-chip{display:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.stage-ctl{position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;align-items:center;gap:10px;z-index:7}
+.dots{display:flex;gap:6px}
+.dots button{width:28px;height:28px;border:0;background:transparent;display:grid;place-items:center;padding:0}
+.dots button::after{content:"";width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.35);transition:width .3s var(--ease-out),background .3s}
+.dots button[aria-current="true"]::after{width:22px;background:var(--orange)}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center}
+.icon-btn:hover{background:rgba(255,255,255,.16)}
+.icon-btn .ic{width:16px;height:16px}
+
+/* countdown */
+.launch{position:relative;z-index:5;margin-top:-46px;overflow-x:clip;padding-bottom:12px}
+.launch-card{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow-lg);padding:20px;display:grid;gap:16px;align-items:center}
+@media(min-width:800px){.launch-card{grid-template-columns:1fr auto;padding:22px 28px}}
+.launch-card h2{font-size:22px}
+.launch-card p{color:var(--muted);font-size:15px;margin-top:4px}
+.cd{display:flex;gap:8px}
+.cd div{min-width:68px;text-align:center;background:var(--navy-deep);color:#fff;border-radius:14px;padding:10px 6px 8px}
+.cd b{display:block;font-family:var(--font-d);font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
+.cd span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--on-dark-muted);font-weight:700}
+
+/* marquee */
+.marquee{margin-top:40px;background:var(--orange);color:var(--navy-ink);overflow:hidden;position:relative;transform:rotate(-1.2deg);box-shadow:0 10px 30px rgba(250,96,32,.25)}
+.mq-track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee.paused .mq-track{animation-play-state:paused}
+.mq-track ul{display:flex;gap:0;margin:0;padding:0;list-style:none}
+.mq-track li{display:flex;align-items:center;gap:10px;padding:14px 22px;font-family:var(--font-d);font-weight:700;font-size:18px;white-space:nowrap}
+.mq-track li .ic{width:18px;height:18px;stroke-width:2.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:0;background:var(--navy-ink);color:#fff;display:grid;place-items:center}
+.mq-btn .ic{width:14px;height:14px}
 
 /* sections */
-.sec{padding-top:88px;padding-bottom:24px}
-.eyebrow{margin:0;font:600 14px var(--f-d);letter-spacing:1.4px;text-transform:uppercase;color:var(--btn)}
-.sec h2{margin-top:10px;max-width:720px;font-size:clamp(30px,3.4vw,42px);line-height:1.18;letter-spacing:-.6px;color:var(--nv)}
-.cards{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{padding:28px;border-radius:24px;background:var(--sf);border:1px solid var(--ln);transition:transform .25s ease,box-shadow .25s ease}
-.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(6,51,65,.35)}
-.card .ic{display:grid;place-items:center;width:54px;height:54px;border-radius:16px}
-.card .ic svg.i{width:28px;height:28px}
-.card h3{margin:20px 0 8px;font-size:21px;font-weight:600;color:var(--nv)}
-.card p{margin:0;color:var(--mu)}
-.ic.o{background:var(--orsoft);color:var(--orfg)}.ic.g{background:var(--oksoft);color:var(--ok)}.ic.n{background:var(--tag);color:var(--nv)}
-.how{padding:48px clamp(20px,4vw,56px);border-radius:32px;background:var(--sf);border:1px solid var(--ln)}
-.how h2{margin-top:10px;font-size:clamp(28px,3vw,38px);line-height:1.2;color:var(--nv)}
-.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
-.steps li{display:flex;flex-direction:column;gap:10px}
-.steps .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--nv);color:#fff;font:700 18px var(--f-d)}
-.steps li:last-child .n{background:var(--btn)}
-.steps b{font:600 18px var(--f-d);color:var(--nv)}
-.steps span:last-child{color:var(--mu)}
-.note{margin:36px 0 0;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;padding:18px 20px;border-radius:18px;background:var(--orsoft)}
-.note p{margin:0;flex:1 1 280px;color:var(--tx);font-weight:500}
-.owners{background:var(--nv);color:#fff;margin-top:64px}
-.owners .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:88px;padding-bottom:88px}
-.owners .l{flex:1 1 440px;min-width:0}
-.owners .eyebrow{color:#FFB58F}
-.owners h2{color:#fff;margin-top:10px;font-size:clamp(30px,3.4vw,42px);line-height:1.18}
-.owners p{margin:18px 0 0;max-width:520px;font-size:18px;color:var(--hmu)}
-.owners .acts{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
-.owners .num{margin-top:14px;font-size:15px;color:var(--hmu)}
-.owners .num b{color:#fff;font-weight:600;letter-spacing:.3px}
-.olist{flex:1 1 380px;min-width:0;list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.olist li{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
-.olist svg.i{width:24px;height:24px;color:var(--or);margin-top:2px}
-.olist b{font:600 17px var(--f-d)}
-.olist span span{color:var(--hmu)}
-.story{display:flex;flex-wrap:wrap;gap:28px;align-items:center;padding:36px clamp(20px,4vw,48px);border-radius:28px;background:var(--sf);border:1px solid var(--ln)}
-.story .mk{flex:none;display:grid;place-items:center;width:84px;height:84px;border-radius:24px;background:#EEF3F5}
-.story .mk img{width:56px;height:auto}
-.story div{flex:1 1 420px;min-width:0}
-.story h2{margin:0;font-size:24px;font-weight:600;max-width:none}
-.story p{margin:8px 0 0;color:var(--mu)}
-.sec.last{padding-bottom:88px}
+section{scroll-margin-top:80px}
+.sec{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-text)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange);border-radius:2px}
+.h2{font-size:clamp(32px,5vw,52px);font-weight:800;margin:12px 0 14px;color:var(--navy-ink)}
+.sub{color:var(--muted);font-size:18px;max-width:640px}
+.center{text-align:center}.center .sub{margin:0 auto}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
+@media(min-width:800px){.stats{grid-template-columns:repeat(4,1fr);gap:16px}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 18px;transition:transform .3s var(--ease-out),box-shadow .3s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{font-family:var(--font-d);font-size:clamp(36px,5vw,48px);color:var(--navy);line-height:1;font-variant-numeric:tabular-nums}
+.stat b em{font-style:normal;color:var(--orange)}
+.stat h3{font-size:16px;margin-top:10px;font-family:var(--font-b);font-weight:700;letter-spacing:0}
+.stat p{font-size:14px;color:var(--muted);margin-top:2px}
+
+/* story */
+.story{display:grid;gap:14px;margin-top:44px;counter-reset:st}
+@media(min-width:900px){.story{grid-template-columns:repeat(4,1fr);gap:18px}}
+.st{position:relative;background:var(--surface);border-radius:var(--r-lg);padding:24px 22px;border:1px solid var(--line);overflow:hidden}
+.st::before{counter-increment:st;content:"0" counter(st);position:absolute;right:16px;top:8px;font-family:var(--font-d);font-weight:800;font-size:58px;color:#F3ECE6;line-height:1}
+.st .ib{position:relative;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#EEF4F6;color:var(--navy)}
+.st .ib .ic{width:24px;height:24px}
+.st h3{position:relative;font-size:21px;margin:18px 0 8px}
+.st p{position:relative;color:var(--muted);font-size:15px}
+.st.bad .ib{background:#FDECEC;color:#B42318}
+.st.good{background:var(--navy-deep);color:#fff;border-color:transparent}
+.st.good::before{color:rgba(255,255,255,.07)}
+.st.good p{color:var(--on-dark-muted)}
+.st.good .ib{background:var(--orange);color:var(--navy-ink)}
+
+/* zones */
+.zones-sec{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.zgrid{display:grid;gap:24px;margin-top:40px}
+@media(min-width:980px){.zgrid{grid-template-columns:.95fr 1.05fr;align-items:start}}
+.map{position:relative;background:var(--navy-deep);border-radius:var(--r-xl);padding:14px;color:#fff;overflow:hidden}
+@media(min-width:980px){.map{position:sticky;top:92px}}
+.map svg{width:100%;height:auto}
+.map .note{font-size:12px;color:var(--on-dark-muted);padding:4px 8px 2px}
+.region{cursor:pointer}
+.region rect{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.22);stroke-width:1.5;transition:fill .25s,stroke .25s}
+.region text{fill:#fff;font-family:var(--font-b);font-weight:700;font-size:15px;pointer-events:none}
+.region .cnt{fill:var(--on-dark-muted);font-size:12px;font-weight:500}
+.region:hover rect,.region:focus rect{fill:rgba(250,96,32,.22);stroke:var(--orange)}
+.region[aria-pressed="true"] rect{fill:var(--orange);stroke:var(--orange)}
+.region[aria-pressed="true"] text{fill:var(--navy-ink)}
+.region:focus{outline:none}
+.region:focus-visible rect{stroke:#fff;stroke-width:3}
+.zfind{position:relative}
+.zfind input{width:100%;min-height:54px;border:1.5px solid var(--line);border-radius:16px;padding:0 16px 0 48px;font:inherit;font-size:16px;background:var(--cream);color:var(--ink)}
+.zfind input:focus{border-color:var(--navy);outline:none;box-shadow:0 0 0 4px rgba(6,51,65,.12)}
+.zfind .ic{position:absolute;left:16px;top:17px;color:var(--muted)}
+.zfind-help{font-size:14px;color:var(--muted);margin:6px 2px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tab{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:var(--navy)}
+.tab:hover{border-color:var(--navy)}
+.tab[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.zlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.zc{position:relative;text-align:left;min-height:84px;padding:12px 14px;border-radius:16px;border:1.5px solid var(--line);background:#fff;transition:transform .2s var(--ease-out),border-color .2s,box-shadow .2s}
+.zc:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:var(--shadow)}
+.zc b{display:block;font-family:var(--font-d);font-size:17px;color:var(--navy-ink);line-height:1.2;padding-right:20px}
+.zc small{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.35}
+.zc .star{position:absolute;right:10px;top:12px;width:18px;height:18px;color:var(--orange);fill:var(--orange);stroke:var(--orange)}
+.zc .no{font-size:11px;font-weight:700;color:var(--orange-text);letter-spacing:.05em}
+.zc.hit{border-color:var(--orange);background:var(--orange-soft)}
+.legend{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-top:12px}
+.legend .ic{width:15px;height:15px;color:var(--orange);fill:var(--orange)}
+.empty{grid-column:1/-1;padding:28px;text-align:center;border:1.5px dashed var(--line);border-radius:16px;color:var(--muted)}
+
+/* wizard */
+.wiz{margin-top:40px;background:var(--navy-deep);color:#fff;border-radius:var(--r-xl);padding:26px 20px;position:relative;overflow:hidden}
+@media(min-width:800px){.wiz{padding:44px 48px}}
+.wiz .orb{width:300px;height:300px;background:rgba(250,96,32,.28);right:-100px;top:-100px}
+.wiz-in{position:relative;max-width:760px;margin:0 auto}
+.prog{height:6px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:33%;background:var(--orange);border-radius:99px;transition:width .5s var(--ease-out)}
+.wq{font-size:clamp(24px,3.4vw,34px);margin:22px 0 18px}
+.wstep{font-size:13px;color:var(--on-dark-muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:18px}
+.opts{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.opt{min-height:56px;text-align:left;padding:12px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-weight:700;transition:background .2s,border-color .2s,transform .18s}
+.opt small{display:block;font-weight:500;color:var(--on-dark-muted);font-size:13px}
+.opt:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4)}
+.opt:active{transform:scale(.98)}
+.wfoot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}
+.wback{background:none;border:0;color:var(--on-dark-muted);font-weight:700;min-height:44px;padding:0 6px;display:inline-flex;align-items:center;gap:6px}
+.wback:hover{color:#fff}
+.wres{animation:pop .6s var(--spring)}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
+.wres .big{display:flex;align-items:center;gap:14px;margin:16px 0}
+.wres .pin{width:60px;height:60px;border-radius:18px;background:var(--orange);color:var(--navy-ink);display:grid;place-items:center;flex:none}
+.wres .pin .ic{width:28px;height:28px}
+.wres h3{font-size:clamp(30px,4vw,42px)}
+.wres p{color:var(--on-dark-muted)}
+.wres .alts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.wres .btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* verified */
+.ver-grid{display:grid;gap:32px;align-items:center;margin-top:8px}
+@media(min-width:900px){.ver-grid{grid-template-columns:1fr 1fr;gap:56px}}
+.badge-art{position:relative;aspect-ratio:1/1;max-width:440px;margin:0 auto;width:100%}
+.badge-art .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(6,51,65,.18);animation:spin 40s linear infinite}
+.badge-art .ring.r2{inset:12%;border-style:solid;border-color:rgba(250,96,32,.25)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge-art .core{position:absolute;inset:24%;border-radius:36%;background:linear-gradient(145deg,var(--navy-2),var(--navy-deep));display:grid;place-items:center;box-shadow:var(--shadow-lg);transform:rotate(-8deg)}
+.badge-art .core svg{width:46%;height:46%;color:var(--orange);stroke-width:1.8}
+.badge-art .lbl{position:absolute;background:#fff;border-radius:14px;padding:9px 13px;box-shadow:var(--shadow);font-weight:700;font-size:14px;display:flex;align-items:center;gap:7px}
+.badge-art .lbl .ic{width:16px;height:16px;color:var(--green)}
+.badge-art .l1{left:-2%;top:16%}.badge-art .l2{right:-2%;top:40%}.badge-art .l3{left:6%;bottom:12%}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.checks .tick{width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;flex:none}
+.checks .tick .ic{width:16px;height:16px;stroke-width:3}
+.checks b{display:block}
+.checks span{color:var(--muted);font-size:15px}
+.js .checks li{opacity:0;transform:translateX(-14px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.js .checks.in li{opacity:1;transform:none}
+.checks.in li:nth-child(2){transition-delay:.08s}.checks.in li:nth-child(3){transition-delay:.16s}.checks.in li:nth-child(4){transition-delay:.24s}.checks.in li:nth-child(5){transition-delay:.32s}
+
+/* features */
+.feat{display:grid;gap:14px;margin-top:40px}
+@media(min-width:700px){.feat{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.feat{grid-template-columns:repeat(3,1fr)}}
+.fc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;transition:transform .3s var(--ease-out),box-shadow .3s,border-color .3s}
+.fc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.fc .ib{width:48px;height:48px;border-radius:14px;background:var(--orange-soft);color:var(--orange-text);display:grid;place-items:center}
+.fc h3{font-size:20px;margin:16px 0 6px}
+.fc p{color:var(--muted);font-size:15px}
+
+/* parents + owners */
+.duo{display:grid;gap:16px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+.panel{border-radius:var(--r-xl);padding:32px 26px;position:relative;overflow:hidden}
+@media(min-width:900px){.panel{padding:44px 40px}}
+.panel.par{background:var(--orange-soft)}
+.panel.own{background:var(--navy-deep);color:#fff}
+.panel h2{font-size:clamp(28px,3.6vw,38px);font-weight:800}
+.panel>p{margin-top:10px;font-size:17px}
+.panel.par>p{color:#5A3B2C}
+.panel.own>p{color:var(--on-dark-muted)}
+.plist{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.plist li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.plist .ic{color:var(--orange-text);margin-top:3px}
+.panel.own .plist .ic{color:var(--orange)}
+.panel .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.panel .wa-num{margin-top:12px;font-size:14px;color:var(--on-dark-muted)}
+
+/* founder */
+.founder{display:grid;gap:24px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-xl);padding:30px 24px}
+@media(min-width:800px){.founder{grid-template-columns:auto 1fr;padding:44px 48px;gap:40px}}
+.avatar{width:120px;height:120px;border-radius:36px;background:linear-gradient(145deg,var(--orange),#FF9E6B);display:grid;place-items:center;color:var(--navy-ink);font-family:var(--font-d);font-weight:800;font-size:56px;transform:rotate(-6deg);box-shadow:0 18px 40px rgba(250,96,32,.35)}
+.founder blockquote{margin:0;font-family:var(--font-d);font-size:clamp(22px,2.8vw,30px);font-weight:700;line-height:1.25;color:var(--navy-ink)}
+.founder blockquote::before{content:"\201C";color:var(--orange)}
+.founder blockquote::after{content:"\201D";color:var(--orange)}
+.founder .who{margin-top:14px;color:var(--muted)}
+.founder .who b{color:var(--ink)}
+
+/* faq */
+.faq{max-width:820px;margin:36px auto 0;display:grid;gap:10px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .ic{transition:transform .3s var(--ease-out);color:var(--orange-text)}
+.faq details[open] summary .ic{transform:rotate(45deg)}
+.faq .ans{padding:0 20px 18px;color:var(--muted)}
+.faq .ans a{color:var(--orange-text);font-weight:700}
+
+/* final cta */
+.final{background:var(--navy-deep);color:#fff;border-radius:var(--r-xl);padding:48px 24px;text-align:center;position:relative;overflow:hidden}
+.final .orb.o1{right:-80px;top:-120px}
+.final .orb.o2{left:-120px;bottom:-160px}
+.final h2{position:relative;font-size:clamp(34px,5.5vw,60px);font-weight:800}
+.final p{position:relative;color:var(--on-dark-muted);font-size:18px;margin:14px auto 26px;max-width:560px}
+.final .btns{position:relative;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 
 /* footer */
-footer{border-top:1px solid rgba(6,51,65,.1);background:#fff}
-.foot{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-start;padding-top:40px;padding-bottom:20px}
-.foot img{height:36px;width:auto}
-.foot p{margin:8px 0 0;color:var(--mu)}
-.foot nav{display:flex;flex-wrap:wrap;gap:4px 28px;font:500 15px var(--f-d)}
-.foot nav a{min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
-.copy{margin:0 auto;padding-bottom:28px;font-size:14px;color:var(--mu)}
+footer{padding:56px 0 110px;color:var(--muted);font-size:15px}
+.fgrid{display:grid;gap:28px}
+@media(min-width:800px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer .brand{--ink:var(--navy);--hole:var(--cream)}
+footer .brand svg{width:150px;height:40px}
+footer h4{font-family:var(--font-b);font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink);margin-bottom:12px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+footer a{text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:36px}
+footer a:hover{color:var(--orange-text)}
+.fbot{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px}
 
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ground,.pinup img,.float,.dot::after{animation:none}.card,.btn{transition:none}}
+/* floating CTA */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:8px;min-height:54px;padding:0 20px 0 16px;border-radius:999px;border:0;background:var(--orange);color:var(--navy-ink);font-weight:800;font-size:16px;box-shadow:0 12px 34px rgba(250,96,32,.45);transform:translateY(120px);opacity:0;transition:transform .45s var(--spring),opacity .3s;padding-bottom:env(safe-area-inset-bottom,0)}
+.fab.show{transform:none;opacity:1}
+.fab:active{transform:scale(.96)}
 
-/* phones */
-@media (max-width:640px){
-  .wrap{padding:0 16px}
-  .nav{flex-wrap:nowrap}
-  .brand img{height:38px}
-  .links{gap:4px 16px;font-size:14px;flex-wrap:nowrap}
-  .links .hide-sm{display:none}
-  .links .btn{min-height:44px;padding:0 16px;font-size:14px}
-  .hero{padding-top:16px;padding-bottom:56px;gap:24px}
-  .lead{font-size:17px}
-  .cta .btn{width:100%}
-  .city{height:380px;flex-basis:100%}
-  .stage{transform:scale(.64)}
-  .fa{right:0;bottom:84px}.fb{display:none}.fc{left:4%;bottom:8px}
-  .float{padding:10px 12px}
-  .sec{padding-top:56px}
-  .owners .wrap{padding-top:56px;padding-bottom:56px}
-  .owners .acts .btn{width:100%}
+/* dialogs */
+dialog{border:0;padding:0;border-radius:24px;width:min(460px,calc(100vw - 32px));box-shadow:var(--shadow-lg);color:var(--ink);background:var(--surface)}
+dialog::backdrop{background:rgba(2,24,32,.62);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .45s var(--spring)}
+.dlg{padding:24px 22px 22px;position:relative}
+.dlg h3{font-size:24px;padding-right:40px}
+.dlg p{color:var(--muted);margin-top:8px}
+.x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--cream);display:grid;place-items:center}
+.x:hover{background:var(--line)}
+.clist{display:grid;gap:10px;margin-top:18px}
+.copt{display:flex;align-items:center;gap:12px;padding:14px;border-radius:16px;border:1.5px solid var(--line);background:#fff;text-align:left;width:100%}
+.copt .ib{width:44px;height:44px;border-radius:12px;background:#EEF4F6;color:var(--navy);display:grid;place-items:center;flex:none}
+.copt b{display:block}
+.copt small{color:var(--muted)}
+.copt .st2{margin-left:auto;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.copt.on{border-color:var(--orange);background:var(--orange-soft)}
+.copt.on .ib{background:var(--orange);color:var(--navy-ink)}
+.st2.live{background:var(--green-soft);color:var(--green)}
+.st2.soon{background:#EEF4F6;color:var(--muted)}
+.copt[disabled]{cursor:not-allowed;opacity:.75}
+.dlg .areas{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.dlg .areas span{background:#EEF4F6;color:var(--navy);font-weight:700;font-size:13px;padding:6px 10px;border-radius:9px}
+.dlg .near{margin-top:14px;font-size:15px}
+.dlg .near b{color:var(--ink)}
+.dlg .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.dlg .btns .btn{flex:1 1 auto}
+.sumry{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sumry span{background:var(--orange-soft);color:var(--orange-text);font-weight:700;font-size:13px;padding:6px 10px;border-radius:9px}
+.dlg .lk{width:56px;height:56px;border-radius:18px;background:var(--orange-soft);color:var(--orange-text);display:grid;place-items:center;margin-bottom:14px}
+.dlg .lk .ic{width:26px;height:26px}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease-out),transform .7s var(--ease-out)}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .js .reveal,.js .checks li{opacity:1;transform:none}
+  .squiggle path{stroke-dashoffset:0}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+
+<!-- icon + logo sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="300 480 1450 380">
+      <path style="fill:var(--ink)" d="M 466.048 497.288 C 470.332 496.96 474.643 496.642 478.942 496.767 C 490.894 497.116 503.753 500.533 514.068 506.665 C 532.794 517.799 554.683 543.412 570.792 559.332 C 585.223 573.593 600.401 587.376 614.203 602.235 C 622.537 611.208 630.425 621.346 634.03 633.209 C 639.264 650.432 638.388 739.084 637.445 761.349 C 636.551 782.467 628.224 801.673 612.451 815.932 C 588.871 837.249 562.088 836.023 532.565 835.956 C 519.537 835.926 506.399 836.201 493.39 835.503 C 507.293 818.158 520.264 801.729 531.299 782.367 C 548.003 782.787 570.583 785.903 581.959 771.008 C 584.776 767.287 586.644 762.937 587.404 758.333 C 588.079 754.1 588.002 747.721 587.931 743.319 C 587.459 713.846 588.963 684.067 587.095 654.675 C 586.507 645.412 582.006 640.101 575.642 633.828 C 554.995 613.477 534.209 593.192 513.82 572.576 C 506.821 565.538 499.262 557.219 491.356 551.313 C 484.302 547.935 471.544 544.545 464.675 550.187 C 435.735 573.954 410.59 602.355 383.567 628.236 C 369.382 641.821 365.965 645.666 365.857 665.486 L 365.846 728.84 C 365.946 778.747 367.478 783.599 418.485 783.037 C 430.654 800.699 443.061 819.568 456.889 835.862 C 422.692 835.166 376.465 841.432 348.815 821.978 C 332.261 810.118 321.019 792.238 317.503 772.179 C 314.562 754.966 314.513 662.8 317.283 645.404 C 319.137 633.763 322.556 623.614 329.4 614.006 C 342.766 595.242 363.188 578.633 379.634 562.378 C 394.904 547.284 420.837 518.53 437.475 507.496 C 446.177 501.725 455.864 499.009 466.048 497.288 z"/>
+      <path style="fill:var(--ink)" d="M 787.563 572.335 C 817.643 568.621 844.611 579.482 867.837 597.798 C 882.061 609.015 883.929 624.555 872.433 638.638 C 866.919 646.657 851.636 649.876 843.556 643.626 C 816.561 622.743 785.501 611.584 758.176 643.248 C 749.111 653.86 744.663 667.654 745.819 681.562 C 746.942 695.718 753.733 707.926 764.624 716.94 C 776.479 726.599 791.682 731.16 806.896 729.62 C 818.3 728.38 827.832 720.714 834.86 712.096 C 824.147 712.248 808.789 714.159 800.59 706.039 C 791.819 697.351 792.104 681.475 801.197 673.129 C 810.588 664.51 827.538 666.765 839.361 667.073 C 857.427 666.793 888.923 662.274 892.179 686.712 C 898.329 732.869 858.463 773.794 814.8 780.538 C 786.379 784.64 757.486 777.382 734.377 760.338 C 712.388 743.987 697.905 719.474 694.192 692.325 C 685.402 630.809 727.219 580.499 787.563 572.335 z"/>
+      <path fill="#FA6020" d="M 1461.23 571.339 C 1462.98 571.105 1464.74 570.921 1466.5 570.787 C 1494.3 568.737 1516.18 578.877 1538.62 596.437 C 1557.97 611.583 1557.04 640.109 1531.02 646.788 C 1518.39 650.03 1506.24 634.461 1496.15 629.356 C 1488.37 625.42 1477.73 623.109 1468.48 623.551 C 1454.29 624.337 1440.97 630.652 1431.38 641.143 C 1421.93 651.805 1417.11 665.791 1417.99 680.012 C 1419.62 709.751 1447.6 731.213 1476.39 729.782 C 1489.52 729.13 1498.78 720.696 1506.81 711.318 C 1506.31 711.35 1505.81 711.378 1505.31 711.403 C 1494.1 711.956 1481.73 713.072 1472.83 704.735 C 1468.72 700.903 1466.38 695.542 1466.36 689.923 C 1466.3 683.931 1468.7 678.177 1473.01 674.012 C 1482.4 664.863 1498.79 666.922 1511.5 667.035 C 1532.66 666.94 1557.73 662.815 1562.47 689.892 C 1570.46 735.422 1528.82 773.347 1487.07 780.23 C 1459.92 784.847 1432.06 778.248 1409.86 761.943 C 1330.66 704.524 1360.75 585.845 1461.23 571.339 z"/>
+      <path style="fill:var(--ink)" d="M 467.343 604.244 C 493.325 600.972 516.402 608.584 534.608 627.598 C 549.9 643.322 558.127 664.596 557.392 686.517 C 556.443 720.01 527.77 758.783 508.207 784.327 C 502.387 791.926 491.97 805.392 485.491 811.584 C 483.684 812.7 481.931 813.558 479.863 814.095 C 476.449 814.981 473.567 814.67 470.574 812.733 C 450.79 799.931 403.38 719.871 398.802 694.763 C 395.263 675.354 401.125 654.185 412.295 638.177 C 425.848 618.754 444.414 608.385 467.343 604.244 z"/>
+      <path style="fill:var(--hole)" d="M 474.34 649.58 C 492.047 647.586 508.072 660.187 510.31 677.865 C 512.548 695.543 500.17 711.74 482.525 714.222 C 470.892 715.858 459.278 711.106 452.13 701.783 C 444.982 692.46 443.406 680.012 448.005 669.202 C 452.604 658.392 462.666 650.895 474.34 649.58 z"/>
+      <path fill="#FA6020" d="M 473.553 665.603 C 479.463 664.064 485.74 665.894 489.896 670.368 C 494.051 674.843 495.414 681.237 493.444 687.017 C 491.474 692.797 486.488 697.028 480.465 698.032 C 471.71 699.491 463.356 693.803 461.506 685.122 C 459.655 676.44 464.964 667.84 473.553 665.603 z"/>
+      <path style="fill:var(--ink)" d="M 1133.72 627.243 C 1151.64 625.566 1164.09 627.854 1178.65 638.225 C 1180.29 636.483 1182.06 634.87 1183.95 633.401 C 1199.68 621.006 1228.82 628.164 1228.24 645.817 C 1227.19 678.124 1232.74 731.403 1227.87 761.941 C 1226.83 768.383 1223.22 774.125 1217.86 777.845 C 1204.5 787.082 1187.61 781.907 1178.78 768.888 C 1171.08 775.721 1163.89 779.281 1153.6 781.137 C 1135.95 784.298 1117.77 780.356 1103.01 770.17 C 1086.01 758.05 1074.55 739.641 1071.19 719.034 C 1063.57 674.623 1088.52 634.991 1133.72 627.243 z"/>
+      <path style="fill:var(--hole)" d="M 1144.46 677.875 C 1159.07 675.138 1173.13 684.744 1175.9 699.348 C 1178.67 713.952 1169.1 728.042 1154.5 730.843 C 1139.86 733.653 1125.71 724.041 1122.94 709.392 C 1120.16 694.743 1129.8 680.621 1144.46 677.875 z"/>
+      <path style="fill:var(--ink)" d="M 935.999 570.244 C 973.462 567.651 965.763 610.561 965.794 635.324 C 991.272 622.744 1013.55 625.145 1034.96 645.135 C 1045.24 654.071 1057.24 675.885 1055 690.56 C 1051.18 715.558 1068.14 780.119 1029.24 781.386 C 994.104 782.53 1001.53 740.46 1001.86 717.25 C 1002.21 700.816 1004.2 672.243 978.542 678.123 C 951.733 684.267 974.481 751.551 961.115 770.354 C 948.602 787.958 916.337 783.489 912.331 763.324 C 910.156 752.374 911.237 732.143 911.247 720.514 C 911.081 694.774 911.188 669.034 911.567 643.296 C 911.785 625.774 911.191 607.942 912.221 590.451 C 912.994 577.309 924.567 572.166 935.999 570.244 z"/>
+      <path fill="#FA6020" d="M 1647.03 627.469 C 1689.38 623.974 1726.6 655.321 1730.35 697.641 C 1734.11 739.96 1703 777.375 1660.7 781.395 C 1618.03 785.451 1580.21 754.002 1576.42 711.309 C 1572.63 668.615 1604.32 630.995 1647.03 627.469 z"/>
+      <path style="fill:var(--hole)" d="M 1651.16 677.29 C 1665.92 675.588 1679.33 686.022 1681.3 700.75 C 1683.27 715.477 1673.08 729.071 1658.4 731.311 C 1648.65 732.798 1638.86 728.908 1632.8 721.138 C 1626.74 713.368 1625.34 702.93 1629.15 693.839 C 1632.95 684.747 1641.37 678.42 1651.16 677.29 z"/>
+      <path style="fill:var(--ink)" d="M 1274.84 625.311 C 1288.08 625.851 1292.51 630.576 1300.91 639.659 C 1318.47 623.131 1352.22 619.994 1352.47 651.619 C 1351.7 680.71 1321.16 669.475 1308.09 681.441 C 1298.08 690.6 1301.81 730.514 1301.94 743.75 C 1302.02 753.062 1302.5 762.376 1296.92 770.278 C 1284.76 787.5 1251.61 783.981 1248.67 761.104 C 1247.35 750.793 1247.45 740.096 1247.5 729.786 C 1247.62 703.147 1246.5 676.394 1247.94 649.816 C 1248.86 633.238 1259.76 627.238 1274.84 625.311 z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8V4Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 7V4h6v3M9 11v6M15 11v6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 3 3 5v16l6-2 6 2 6-2V3l-6 2-6-2Z"/><path d="M9 3v16M15 5v16"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-rupee" viewBox="0 0 24 24"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"/></symbol>
+    <symbol id="i-phone2" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 21l2.2-5.5A8.4 8.4 0 1 1 21 11.5Z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+  </defs>
+</svg>
+
 <header class="top">
-  <div class="wrap nav">
-    <a class="brand" href="/" aria-label="GharGo home"><img src="/logo-white.svg" alt="GharGo" width="174" height="44"></a>
-    <nav class="links" aria-label="Main">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#owners">For PG owners</a>
-      <a class="btn" href="https://www.instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Follow us</a>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GharGo home"><svg viewBox="0 0 1450 380" aria-hidden="true"><use href="#logo"/></svg></a>
+    <button class="city" id="cityBtn" type="button" aria-haspopup="dialog" aria-controls="cityDlg">
+      <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span id="cityName">Guwahati</span><svg class="ic ic-sm" aria-hidden="true"><use href="#i-down"/></svg>
+    </button>
+    <nav class="nav" aria-label="Main">
+      <a href="#zones">Zones</a><a href="#how">Kaise kaam karta hai</a><a href="#verified">Verified</a><a href="#owners">PG owners</a><a href="#faq">FAQ</a>
     </nav>
-  </div>
-
-  <div class="wrap hero">
-    <div class="txt">
-      <div class="tags">
-        <p class="pill soon"><span class="dot" aria-hidden="true"></span>Launching soon</p>
-        <p class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Starting in Guwahati, Assam</p>
-      </div>
-      <h1>Find your PG in Guwahati. <span>Easy.</span></h1>
-      <p class="lead">Verified PGs, rooms and flats near your college. Shortlist, plan up to 8 visits in one day, and book every visit for free. <b>The GharGo app is coming very soon.</b></p>
-
-      <div class="cta">
-        <a class="btn" href="https://www.instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>Follow on Instagram</a>
-        <a class="btn ol" href="#owners">Own a PG? List it free</a>
-      </div>
-
-      <ul class="ticks">
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Physically verified PGs</li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Visit booking is free</li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Log in with just your phone</li>
-      </ul>
-    </div>
-
-    <div class="city" aria-hidden="true">
-      <div class="glow"></div>
-      <div class="stage"><div class="ground">
-        <div class="tile"></div><div class="road h"></div><div class="road v"></div><div class="lane"></div>
-        <div class="tree t1"></div><div class="tree t2"></div><div class="tree t3"></div>
-        <div class="bld b1">
-          <div class="fr"><span class="win"></span><span class="door"></span><span class="win"></span></div>
-          <div class="sd"><span class="win"></span><span class="win"></span></div>
-          <div class="rf"></div>
-          <div class="pinpost"><div class="pinup"><img src="/pin.svg" alt="" width="72" height="94"></div></div>
-        </div>
-        <div class="bld b2"><div class="fr"><span class="win"></span><span class="win"></span></div><div class="sd"></div><div class="rf"></div></div>
-        <div class="bld b3"><div class="fr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="sd"></div><div class="rf"></div></div>
-      </div></div>
-      <div class="float fa"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Physically verified</b><span>GharGo team visited</span></span></div>
-      <div class="float f2 fb"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b>Up to 8 visits in a day</b><span>Your Visit Plan</span></span></div>
-      <div class="float fc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 18V8m0 6h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg></span><span><b>Rent per bed</b><span class="g">Free beds shown</span></span></div>
+    <div class="top-cta">
+      <a class="btn btn-ghost" id="loginBtn" data-login href="https://app.ghargo.in">Login</a>
+      <a class="btn btn-primary" href="#owners">List your PG</a>
     </div>
   </div>
 </header>
 
 <main id="main">
-  <section class="wrap sec" id="plan">
-    <p class="eyebrow">Why GharGo</p>
-    <h2>No more walking around for days to see a few PGs</h2>
-    <div class="cards">
-      <article class="card"><span class="ic o"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></svg></span>
-        <h3>Visit Plan: 8 PGs in one day</h3><p>Shortlist up to 8 places for one day. Each owner confirms a time, and your day is planned for you.</p></article>
-      <article class="card"><span class="ic g"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <h3>Verified by our own team</h3><p>The Verified badge goes only to PGs our team has visited in person: rooms, photos and the owner checked.</p></article>
-      <article class="card"><span class="ic n"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
-        <h3>Free visits, private details</h3><p>Booking a visit costs nothing. Your phone number stays private, and the exact address comes once the owner confirms.</p></article>
-    </div>
-  </section>
+<section class="hero" aria-labelledby="h1">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>Students ke liye launch: 18 Jan 2027</span>
+      <h1 id="h1">PG dhundo, <span class="u">easy.<svg class="squiggle" viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true"><path d="M2 11c22-8 40-8 60-2s38 6 58-1 42-7 78 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+      <p class="lead">Guwahati ke <b>team-verified</b> PGs, rooms aur flats — <b>44 zones</b> mein, ek hi jagah. Room-wise rent, vacant beds dekho, visit book karo. Broker ke chakkar khatam.</p>
 
-  <section class="wrap sec" id="how">
-    <div class="how">
-      <p class="eyebrow">How it will work</p>
-      <h2>From search to your new room in 4 steps</h2>
-      <ol class="steps">
-        <li><span class="n">1</span><b>Pick area and budget</b><span>Jalukbari to start, more areas soon. Filter by PG, room, 1BHK or 2BHK.</span></li>
-        <li><span class="n">2</span><b>Shortlist what you like</b><span>See rooms, free beds, rent per bed and photos. Tap the heart to save.</span></li>
-        <li><span class="n">3</span><b>Book visits for free</b><span>Pick a day. The owner confirms a time and you get it on WhatsApp.</span></li>
-        <li><span class="n">4</span><b>Visit and move in</b><span>See the places in person, pick the one you like, and settle in.</span></li>
-      </ol>
-      <div class="note">
-        <p>The app opens for students in Guwahati soon. Follow us to know the day it goes live.</p>
-        <a class="btn" href="https://www.instagram.com/ghargo_in" target="_blank" rel="noopener">Follow on Instagram<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="owners" id="owners">
-    <div class="wrap">
-      <div class="l">
-        <p class="eyebrow">For PG owners</p>
-        <h2>Own a PG in Guwahati? List it free.</h2>
-        <p>Talk to GharGo on WhatsApp. We add your PG, our team visits and verifies it, and students start asking to visit.</p>
-        <div class="acts">
-          <a class="btn lt" href="https://wa.me/918876374290?text=Hi%20GharGo%2C%20I%20own%20a%20PG%20in%20Guwahati%20and%20want%20to%20list%20it." target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="color:#0D7552"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>Talk to GharGo on WhatsApp</a>
+      <form class="search" id="searchForm" aria-label="PG search">
+        <div class="field">
+          <label for="sZone">Zone / area</label>
+          <select id="sZone"><option value="">Saare zones</option></select>
         </div>
-        <p class="num">WhatsApp: <b>+91 88763 74290</b></p>
+        <div class="field">
+          <label for="sType">Type</label>
+          <select id="sType">
+            <option>PG</option><option>Hostel</option><option>Room</option><option>1BHK</option><option>2BHK</option><option>Flat</option><option>Assam Type House</option><option>Independent House</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sFor">Kiske liye</label>
+          <select id="sFor"><option>Anyone</option><option>Boys</option><option>Girls</option></select>
+        </div>
+        <button class="btn btn-primary" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>Search</button>
+      </form>
+      <div class="quick" id="quick"><span>Popular:</span></div>
+    </div>
+
+    <div class="stage" aria-roledescription="carousel" aria-label="Sample PG cards">
+      <div class="stack" id="stack"></div>
+      <div class="float-chip fc1" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg>Team ne khud visit kiya</div>
+      <div class="float-chip fc2" aria-hidden="true"><svg class="ic"><use href="#i-bed"/></svg>Room-wise vacant beds</div>
+      <div class="stage-ctl">
+        <div class="dots" id="dots"></div>
+        <button class="icon-btn" id="stackPause" type="button" aria-label="Pause card animation"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button>
       </div>
-      <ul class="olist">
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span><b>Free listing at launch</b><br><span>Rooms, beds and rent per bed, all on one page.</span></span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span><b>Visit requests on WhatsApp</b><br><span>Confirm a time in the app or on WhatsApp.</span></span></li>
-        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6z"/></svg><span><b>Verified badge after our visit</b><br><span>Students trust PGs our team has seen.</span></span></li>
+    </div>
+  </div>
+</section>
+
+<div class="launch">
+  <div class="wrap">
+    <div class="launch-card reveal">
+      <div>
+        <h2>Students ke liye GharGo khulega</h2>
+        <p>Soft launch <b>18 January 2027</b> · Public launch 5 April 2027 · Shuruaat Guwahati se</p>
+      </div>
+      <div class="cd" role="timer" aria-live="off" aria-label="Soft launch countdown">
+        <div><b id="cdD">--</b><span>Din</span></div>
+        <div><b id="cdH">--</b><span>Ghante</span></div>
+        <div><b id="cdM">--</b><span>Minute</span></div>
+        <div><b id="cdS">--</b><span>Second</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" id="marquee">
+    <div class="mq-track" aria-hidden="true">
+      <ul>
+        <li><svg class="ic"><use href="#i-check"/></svg>Team-visited PGs</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>44 zones of Guwahati</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Room-wise rent</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Vacant beds live</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Boys · Girls · Anyone</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Owner ID checked at visit</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Visit booking in app</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Made in Assam</li>
+      </ul>
+      <ul>
+        <li><svg class="ic"><use href="#i-check"/></svg>Team-visited PGs</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>44 zones of Guwahati</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Room-wise rent</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Vacant beds live</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Boys · Girls · Anyone</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Owner ID checked at visit</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Visit booking in app</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Made in Assam</li>
       </ul>
     </div>
-  </section>
+    <p class="sr">GharGo: team-visited PGs, 44 zones of Guwahati, room-wise rent, vacant beds, boys, girls and anyone, owner ID checked at visit, visit booking in app, made in Assam.</p>
+    <button class="mq-btn" id="mqPause" type="button" aria-label="Pause scrolling text"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button>
+  </div>
+</div>
 
-  <section class="wrap sec last">
+<section class="sec" aria-labelledby="statsH">
+  <div class="wrap center">
+    <span class="eyebrow">Asli numbers, koi jhooth nahi</span>
+    <h2 class="h2" id="statsH">Poora Guwahati, 1 km ke tukdon mein.</h2>
+    <p class="sub">Har zone mein hamari local team hai jo PG pe khud jaati hai. Jab tak PG visit na ho, "Verified" nahi milta.</p>
+    <div class="stats">
+      <div class="stat reveal"><b data-count="44">44</b><h3>Zones</h3><p>Jalukbari se Khanapara tak</p></div>
+      <div class="stat reveal"><b><span data-count="1">1</span> <em>km</em></b><h3>Har zone ka range</h3><p>Paas-paas ke PG ek saath</p></div>
+      <div class="stat reveal"><b><span data-count="60">60</span><em>+</em></b><h3>Local team members</h3><p>Guwahati ke alag-alag area se</p></div>
+      <div class="stat reveal"><b data-count="17">17</b><h3>Student hub zones</h3><p>GU, Cotton, GMCH, IIT, AdtU...</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how" aria-labelledby="howH" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Kaise kaam karta hai</span>
+    <h2 class="h2" id="howH">Bag haath mein, PG ka pata nahi? Ab nahi.</h2>
+    <p class="sub">Naye shehar mein room dhundna padhai se zyada mushkil nahi hona chahiye.</p>
     <div class="story">
-      <span class="mk"><img src="/ghargo-icon.svg" alt="" width="56" height="58"></span>
+      <article class="st bad reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></div><h3>Pehle aisa hota tha</h3><p>Ek-ek gali ghoomo, 10 call karo, broker ko paise do — aur phir bhi room photo jaisa nahi.</p></article>
+      <article class="st reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg></div><h3>Zone chuno</h3><p>Apne college ya office ke paas wala zone chuno. Us zone ke saare PG ek saath dikhenge.</p></article>
+      <article class="st reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg></div><h3>7–8 PG compare karo</h3><p>Har room ka rent, kitne bed khaali hain, photos — sab ek screen pe. Sabse sasta room pehle dikhega.</p></article>
+      <article class="st good reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Visit book karo</h3><p>App se visit book karo. GharGo team owner se connect karwati hai. Pasand aaye, toh shift ho jao.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec zones-sec" id="zones" aria-labelledby="zonesH">
+  <div class="wrap">
+    <span class="eyebrow">Zone-wise search</span>
+    <h2 class="h2" id="zonesH">Tumhara area, kaunse zone mein?</h2>
+    <p class="sub">Map pe side chuno, ya apna area type karo. Zone pe tap karo toh dikhega usme kaun-kaun se area aur college aate hain.</p>
+    <div class="zgrid">
+      <div class="map reveal">
+        <svg viewBox="0 0 640 400" id="mapSvg" role="group" aria-label="Guwahati map, sides of the city">
+          <defs><linearGradient id="riv" x1="0" x2="1"><stop offset="0" stop-color="#1D6C86"/><stop offset="1" stop-color="#0E5268"/></linearGradient></defs>
+          <path d="M-10 120 C 90 70, 170 150, 280 118 S 470 60, 650 104 L 650 150 C 470 106, 400 170, 280 160 S 90 112, -10 165 Z" fill="url(#riv)" opacity=".9"/>
+          <text x="420" y="132" fill="#9FD3E3" font-size="12" font-family="DM Sans" font-weight="700" letter-spacing="3" opacity=".9">BRAHMAPUTRA</text>
+        </svg>
+        <p class="note">Map sirf idea ke liye hai, scale pe nahi. Tap karke side chuno.</p>
+      </div>
       <div>
-        <h2>Made by a student who lived this problem</h2>
-        <p>Kamrul, a student from Assam, studies at Pragjyotish College and lives in a PG himself. He struggled to find one, saw his friends and juniors go through the same, and started GharGo.</p>
+        <div class="zfind">
+          <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+          <label class="sr" for="zq">Apna area ya college likho</label>
+          <input id="zq" type="search" placeholder="Area ya college likho, jaise Lachit Nagar, GMCH" autocomplete="off">
+        </div>
+        <p class="zfind-help" id="zcount" aria-live="polite">44 zones dikha rahe hain</p>
+        <div class="tabs" id="tabs" role="group" aria-label="Side filter"></div>
+        <div class="zlist" id="zlist"></div>
+        <p class="legend"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>= student / PG hub (college ke paas)</p>
       </div>
     </div>
-  </section>
+
+    <div class="wiz reveal" id="wizard" aria-labelledby="wizH">
+      <div class="orb"></div>
+      <div class="wiz-in">
+        <span class="eyebrow" style="color:#FFC2A3">Confused ho?</span>
+        <h2 class="h2" id="wizH" style="color:#fff;font-size:clamp(28px,4vw,40px)">3 sawaal. Tumhara best zone.</h2>
+        <div class="prog" aria-hidden="true"><i id="wprog"></i></div>
+        <div id="wbody" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="verified" aria-labelledby="verH">
+  <div class="wrap ver-grid">
+    <div class="badge-art reveal" aria-hidden="true">
+      <div class="ring"></div><div class="ring r2"></div>
+      <div class="core"><svg class="ic"><use href="#i-shield"/></svg></div>
+      <div class="lbl l1"><svg class="ic"><use href="#i-check"/></svg>Owner ID dekha</div>
+      <div class="lbl l2"><svg class="ic"><use href="#i-check"/></svg>Rooms match</div>
+      <div class="lbl l3"><svg class="ic"><use href="#i-check"/></svg>Agreement signed</div>
+    </div>
+    <div>
+      <span class="eyebrow">GharGo Verified</span>
+      <h2 class="h2" id="verH">Verified matlab sach mein verified.</h2>
+      <p class="sub">Hum sirf documents upload karwa ke badge nahi dete. Hamari team PG pe khud jaati hai.</p>
+      <ul class="checks" id="checks">
+        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Team PG pe jaati hai</b><span>Us zone ka GharGo team member khud visit karta hai.</span></div></li>
+        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Owner ka ID dekha jaata hai</b><span>Saamne dekha jaata hai. Copy nahi li jaati, data safe.</span></div></li>
+        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Rooms aur photos match</b><span>Jo app mein dikhaya, wahi asli mein hona chahiye.</span></div></li>
+        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Owner agreement sign</b><span>Owner GharGo ke niyam maanta hai, likhit mein.</span></div></li>
+        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><b>Tabhi milta hai badge</b><span>Visit nahi hua? Toh Verified bhi nahi. Simple.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="featH" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">App mein kya milega</span>
+    <h2 class="h2" id="featH">Sab kuch jo PG dhundne mein chahiye.</h2>
+    <div class="feat">
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg></div><h3>Zone-wise search</h3><p>Zone, area, PG ka naam ya GharGo ID se dhundo. Rent ke hisaab se sort karo.</p></article>
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg></div><h3>Room-wise details</h3><p>Single, double, triple — har room ka rent, total beds aur kitne khaali, photos ke saath.</p></article>
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Visit booking</h3><p>Ek din mein kai PG dekhne hain? App se visit book karo, team owner se milwayegi.</p></article>
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Verified badge</h3><p>Sirf un PG pe jinhe GharGo team ne khud visit karke check kiya hai.</p></article>
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Boys · Girls · Anyone</h3><p>Seedha wahi PG dekho jo tumhare liye hai. Faltu scroll nahi.</p></article>
+      <article class="fc reveal"><div class="ib"><svg class="ic" aria-hidden="true"><use href="#i-phone2"/></svg></div><h3>Phone pe app jaisa</h3><p>Website se hi GharGo ko phone pe install karo. Play Store app baad mein aayega.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="owners" aria-label="Parents and PG owners" style="padding-top:0">
+  <div class="wrap duo">
+    <div class="panel par reveal">
+      <span class="eyebrow">Parents ke liye</span>
+      <h2 style="margin-top:12px">Bacche ko Guwahati bhej rahe ho?</h2>
+      <p>Hum samajhte hain. Isliye GharGo pe har cheez saaf-saaf dikhti hai.</p>
+      <ul class="plist">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Verified PG = team ne khud jaakar dekha</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Girls-only aur boys-only PG alag filter</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-rupee"/></svg>Room ka rent pehle se saaf, koi chhupa kharcha nahi</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Visit pehle, faisla baad mein</li>
+      </ul>
+    </div>
+    <div class="panel own reveal">
+      <span class="eyebrow" style="color:#FFC2A3">PG owners ke liye</span>
+      <h2 style="margin-top:12px">Apna PG GharGo pe daalo. Launch pe listing free.</h2>
+      <p>Guwahati ke students tak seedha pahuncho. Rooms, beds aur rent khud manage karo.</p>
+      <ul class="plist">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Hum aapka number add karte hain, aap OTP se login</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Room-wise vacant beds khud update karo</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Team visit ke baad Verified badge</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://wa.me/918876374290?text=Hi%20GharGo%2C%20mera%20PG%20hai.%20Main%20list%20karna%20chahta%20hu." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>WhatsApp karo</a>
+        <a class="btn btn-ghost" data-login href="https://app.ghargo.in"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>Owner login</a>
+      </div>
+      <p class="wa-num">WhatsApp: +91 88763 74290</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-label="Founder" style="padding-top:0">
+  <div class="wrap">
+    <div class="founder reveal">
+      <div class="avatar" aria-hidden="true">K</div>
+      <div>
+        <span class="eyebrow">Kyun banaya</span>
+        <blockquote style="margin-top:12px">Main khud Guwahati mein PG dhundte-dhundte thak gaya tha. Mere dost aur juniors ka bhi yahi haal tha. Isliye GharGo banaya.</blockquote>
+        <p class="who"><b>Kamrul</b> · Founder, GharGo · Pragjyotish College ka student, khud PG mein rehta hai</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" aria-labelledby="faqH" style="padding-top:0">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">FAQ</span><h2 class="h2" id="faqH">Sawaal? Jawab yahan.</h2></div>
+    <div class="faq">
+      <details><summary>GharGo students ke liye kab khulega?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Soft launch 18 January 2027 ko hai, aur public launch 5 April 2027 ko. Abhi hum PG owners aur team ke saath PG add aur verify kar rahe hain.</div></details>
+      <details><summary>Kaunse areas mein milega?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Shuruaat Guwahati se — poore shehar ke 44 zones. Upar zone search mein apna area dhundo. Baad mein aur shehar jodenge.</div></details>
+      <details><summary>"Verified" ka matlab kya hai?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">GharGo team member PG pe khud jaata hai, owner ka ID dekhta hai, rooms aur photos match karta hai, aur owner agreement sign karta hai. Ye sab hone ke baad hi badge milta hai.</div></details>
+      <details><summary>PG owner hoon, kaise judun?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">WhatsApp karo <a href="https://wa.me/918876374290" target="_blank" rel="noopener">+91 88763 74290</a> pe. Hum aapka number owner ke roop mein add karenge, phir aap OTP se login karke PG daal sakte ho.</div></details>
+      <details><summary>App kahan se download karun?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Launch ke baad GharGo website se hi phone pe install ho jayega. Play Store app baad mein aayega.</div></details>
+      <details><summary>Mera data safe hai?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="ans">Haan. Hum aapka personal data safe rakhte hain. Poori jaankari <a href="/privacy">Privacy Policy</a> mein hai.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="finalH" style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <div class="orb o1"></div><div class="orb o2"></div>
+      <h2 id="finalH">Agla ghar, ek tap door.</h2>
+      <p>Launch ki khabar sabse pehle chahiye? Instagram pe follow karo.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Follow @ghargo_in</a>
+        <a class="btn btn-ghost" href="#zones"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Zones dekho</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <div><img src="/logo-navy.svg" alt="GharGo" width="143" height="36"><p>Find PGs, rooms and flats in Guwahati.</p></div>
-    <nav aria-label="Footer">
-      <a href="#how">How it works</a>
-      <a href="#owners">For PG owners</a>
-      <a href="/terms">Terms</a>
-      <a href="/privacy">Privacy</a>
-      <a href="https://www.instagram.com/ghargo_in" target="_blank" rel="noopener">Instagram</a>
-      <a href="mailto:ghargo.app@gmail.com">ghargo.app@gmail.com</a>
-    </nav>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="/" aria-label="GharGo home"><svg viewBox="0 0 1450 380" aria-hidden="true"><use href="#logo"/></svg></a>
+        <p style="margin-top:12px;max-width:340px">Guwahati ke team-verified PGs, rooms aur flats — zone-wise, ek hi jagah. Made in Assam.</p>
+      </div>
+      <div>
+        <h4>GharGo</h4>
+        <ul><li><a href="#zones">Zones</a></li><li><a href="#how">Kaise kaam karta hai</a></li><li><a href="#owners">PG owners</a></li><li><a href="#faq">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://wa.me/918876374290" target="_blank" rel="noopener"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-msg"/></svg>+91 88763 74290</a></li>
+          <li><a href="mailto:ghargo.app@gmail.com"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-mail"/></svg>ghargo.app@gmail.com</a></li>
+          <li><a href="https://instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-insta"/></svg>@ghargo_in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot"><span>© <span id="yr">2026</span> GharGo · Guwahati, Assam</span><span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a></span></div>
   </div>
-  <p class="wrap copy">© 2026 GharGo · Guwahati, Assam</p>
 </footer>
+
+<button class="fab" id="fab" type="button"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>PG chahiye?</button>
+
+<dialog id="cityDlg" aria-labelledby="cityH">
+  <div class="dlg">
+    <h3 id="cityH">Apna shehar chuno</h3>
+    <p>Abhi Guwahati se shuruaat. Naye shehar jald.</p>
+    <div class="clist" id="clist"></div>
+    <form method="dialog"><button class="x" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></form>
+  </div>
+</dialog>
+
+<dialog id="zoneDlg" aria-labelledby="zoneH">
+  <div class="dlg">
+    <span class="eyebrow" id="zoneSide">Zone</span>
+    <h3 id="zoneH" style="margin-top:8px">Zone</h3>
+    <p id="zoneSub"></p>
+    <div class="areas" id="zoneAreas"></div>
+    <p class="near" id="zoneNear"></p>
+    <div class="btns">
+      <button class="btn btn-primary" type="button" id="zoneSearch"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>Is zone mein PG</button>
+    </div>
+    <form method="dialog"><button class="x" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></form>
+  </div>
+</dialog>
+
+<dialog id="soonDlg" aria-labelledby="soonH">
+  <div class="dlg">
+    <h3 id="soonH">Bas thoda sa intezaar!</h3>
+    <p>GharGo students ke liye <b>18 January 2027</b> ko khulega. Tab ye search seedha PG dikhayega:</p>
+    <div class="sumry" id="soonSum"></div>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Follow karo, update milega</a>
+      <button class="btn btn-line" type="button" id="soonZones">Zone details dekho</button>
+    </div>
+    <form method="dialog"><button class="x" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></form>
+  </div>
+</dialog>
+
+<dialog id="loginDlg" aria-labelledby="loginH">
+  <div class="dlg">
+    <div class="lk" aria-hidden="true"><svg class="ic"><use href="#i-key"/></svg></div>
+    <h3 id="loginH">Login jald khulega!</h3>
+    <p>GharGo app abhi PG owners aur team ke liye taiyaar ho raha hai. Login yahin se bahut jald shuru hoga.</p>
+    <p>Students ke liye GharGo <b>18 January 2027</b> ko khulega.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://wa.me/918876374290?text=Hi%20GharGo%2C%20mera%20PG%20hai.%20Main%20list%20karna%20chahta%20hu." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-msg"/></svg>PG owner? WhatsApp karo</a>
+      <a class="btn btn-line" href="https://instagram.com/ghargo_in" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Follow @ghargo_in</a>
+    </div>
+    <form method="dialog"><button class="x" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></form>
+  </div>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $ = function(s,r){return (r||document).querySelector(s)};
+var esc = function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+
+/* ---- Login: app.ghargo.in chalu hone tak popup ----
+   Server + app.ghargo.in live ho jaye, tab sirf false ko true kar dena. */
+var LOGIN_LIVE = false;
+
+/* ---- Cities (baad mein admin panel se aayenge) ---- */
+var CITIES = [
+  {name:'Guwahati', note:'44 zones', status:'live', label:'18 Jan 2027'},
+  {name:'Barpeta Road', note:'Agla shehar', status:'soon', label:'Coming soon'}
+];
+
+/* ---- 44 zones (1 km range). hub = student/PG hub ---- */
+var SIDES = ['West','Central','South','East','North-East','North Bank','Outskirts'];
+var Z = [
+ ['Jalukbari','West',[],['Gauhati University','AEC','ASTU'],1],
+ ['Adabari','West',['Pandu'],[],1],
+ ['Maligaon','West',['Gotanagar'],[],0],
+ ['Kamakhya','West',['Nilachal'],[],0],
+ ['Boragaon','West',['Paschim Boragaon','Sadilapur'],[],0],
+ ['Garchuk','West',['Pamohi'],[],0],
+ ['Dharapur','West',[],[],0],
+ ['Azara','West',[],['GIMT'],1],
+ ['Betkuchi','West',['ISBT'],['Royal Global University'],1],
+ ['Lokhra','West',['Sawkuchi'],[],0],
+ ['Bharalumukh','Central',['Machkhowa'],[],0],
+ ['Santipur','Central',['Kumarpara','Athgaon'],['Pragjyotish College'],1],
+ ['Fancy Bazaar','Central',['Lakhtokia'],[],0],
+ ['Pan Bazaar','Central',['Dighalipukhuri'],['Cotton University','Handique College'],1],
+ ['Uzan Bazaar','Central',['Kharghuli','Latasil'],[],0],
+ ['Paltan Bazaar','Central',['Rehabari','Ambari','Chatribari'],['Railway station'],1],
+ ['Ulubari','Central',['Lachit Nagar','Kachari Basti'],['B. Borooah College'],1],
+ ['Chandmari','Central',['Silpukhuri','Nabagraha','Chenikuthi'],['Coaching hub'],1],
+ ['Geetanagar','Central',[],[],0],
+ ['Zoo Road','Central',['Zoo Tiniali','Sundarpur','Tarun Nagar'],[],0],
+ ['Bhangagarh','Central',['Christian Basti','Rajgarh'],['GMCH'],1],
+ ['Anil Nagar','Central',['Nabin Nagar'],[],0],
+ ['Lal Ganesh','South',['Odalbakra','Birubari'],[],0],
+ ['Kalapahar','South',['Fatasil Ambari'],[],0],
+ ['Kahilipara','South',['Dakhingaon'],[],0],
+ ['Barsapara','South',['Sarusajai'],[],0],
+ ['Ganeshguri','East',['Hengrabari'],[],1],
+ ['Dispur','East',['Last Gate','Rukminigaon'],['Dispur College'],1],
+ ['Hatigaon','East',['Sachal','Japorigog'],[],1],
+ ['Beltola','East',['Survey'],['Coaching hub'],1],
+ ['Bhetapara','East',['Wireless'],[],0],
+ ['Basistha','East',['Basistha Chariali','Lalmati'],[],0],
+ ['Six Mile','East',['VIP Road'],[],1],
+ ['Panjabari','East',[],[],0],
+ ['Khanapara','East',['Jayanagar'],['Veterinary College'],0],
+ ['Noonmati','North-East',['Mathgharia'],[],0],
+ ['Bamunimaidam','North-East',[],[],0],
+ ['Narengi','North-East',['Udayan Vihar'],[],0],
+ ['Satgaon','North-East',[],[],0],
+ ['Panikhaiti','North-East',[],['Assam down town University'],1],
+ ['North Guwahati','North Bank',[],['IIT Guwahati'],1],
+ ['Amingaon','North Bank',[],[],0],
+ ['Jorabat','Outskirts',[],[],0],
+ ['Changsari','Outskirts',[],['AIIMS Guwahati'],0]
+].map(function(r,i){return {no:i+1,name:r[0],side:r[1],areas:r[2],near:r[3],hub:!!r[4]}});
+
+/* ---- search selects ---- */
+var sZone = $('#sZone');
+SIDES.forEach(function(side){
+  var og = document.createElement('optgroup'); og.label = side;
+  Z.filter(function(z){return z.side===side}).forEach(function(z){
+    var o = document.createElement('option'); o.value = z.name; o.textContent = z.name + (z.areas.length ? ' (' + z.areas.slice(0,2).join(', ') + ')' : '');
+    og.appendChild(o);
+  });
+  sZone.appendChild(og);
+});
+var quick = $('#quick');
+['Jalukbari','Pan Bazaar','Santipur','Bhangagarh','Beltola','Six Mile'].forEach(function(n){
+  var b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=n;
+  b.addEventListener('click',function(){ sZone.value=n; openSoon(); });
+  quick.appendChild(b);
+});
+
+/* ---- dialogs ---- */
+function openDlg(d){ if(typeof d.showModal==='function'){ d.showModal(); } else { d.setAttribute('open',''); } }
+document.querySelectorAll('dialog').forEach(function(d){
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+});
+function openSoon(){
+  var bits = [sZone.value || 'Saare zones', $('#sType').value, $('#sFor').value];
+  $('#soonSum').innerHTML = bits.map(function(b){return '<span>'+esc(b)+'</span>'}).join('');
+  openDlg($('#soonDlg'));
+}
+$('#searchForm').addEventListener('submit',function(e){ e.preventDefault(); openSoon(); });
+$('#soonZones').addEventListener('click',function(){
+  $('#soonDlg').close();
+  var z = Z.filter(function(x){return x.name===sZone.value})[0];
+  location.hash = 'zones';
+  if(z) setTimeout(function(){ openZone(z); }, reduce?0:500);
+});
+
+/* login buttons */
+document.querySelectorAll('[data-login]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    if(LOGIN_LIVE) return;
+    e.preventDefault();
+    openDlg($('#loginDlg'));
+  });
+});
+
+/* city */
+var clist = $('#clist');
+CITIES.forEach(function(c,i){
+  var b = document.createElement('button'); b.type='button';
+  b.className = 'copt' + (i===0?' on':'');
+  if(c.status!=='live'){ b.disabled = true; b.setAttribute('aria-disabled','true'); }
+  b.innerHTML = '<span class="ib"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>'+esc(c.name)+'</b><small>'+esc(c.note)+'</small></span><span class="st2 '+(c.status==='live'?'live':'soon')+'">'+esc(c.label)+'</span>';
+  b.addEventListener('click',function(){ $('#cityName').textContent=c.name; $('#cityDlg').close(); });
+  clist.appendChild(b);
+});
+$('#cityBtn').addEventListener('click',function(){ openDlg($('#cityDlg')); });
+
+/* ---- card stack ---- */
+var SAMPLES = [
+  {name:'Nest Girls PG', zone:'Jalukbari', g:'Girls', from:'4,500', beds:3, am:['Wi-Fi','Food','Attached bath'], c:['#FFD9C4','#FFB18A']},
+  {name:'Brahmaputra Boys PG', zone:'Pan Bazaar', g:'Boys', from:'5,200', beds:2, am:['Wi-Fi','Food','Power backup'], c:['#CDE6EE','#8CC3D3']},
+  {name:'Green Leaf Rooms', zone:'Beltola', g:'Anyone', from:'6,000', beds:4, am:['Wi-Fi','Kitchen','Parking'], c:['#DCEFD9','#A9D7A1']},
+  {name:'Campus Corner PG', zone:'Bhangagarh', g:'Boys', from:'5,800', beds:1, am:['Wi-Fi','Food','Study table'], c:['#E9DEF7','#C3AEE8']}
+];
+function roomArt(c,i){
+  var id='g'+i;
+  return '<svg viewBox="0 0 320 178" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient></defs>'+
+  '<rect width="320" height="178" fill="url(#'+id+')"/>'+
+  '<rect x="196" y="26" width="86" height="70" rx="6" fill="#fff" opacity=".75"/><path d="M239 26v70M196 61h86" stroke="'+c[1]+'" stroke-width="4"/>'+
+  '<rect x="0" y="138" width="320" height="40" fill="#063341" opacity=".12"/>'+
+  '<rect x="40" y="96" width="150" height="40" rx="8" fill="#fff"/><rect x="40" y="78" width="46" height="26" rx="8" fill="#fff" opacity=".9"/>'+
+  '<rect x="34" y="122" width="162" height="22" rx="6" fill="#063341" opacity=".85"/><rect x="40" y="144" width="8" height="14" fill="#063341" opacity=".85"/><rect x="182" y="144" width="8" height="14" fill="#063341" opacity=".85"/>'+
+  '<rect x="92" y="100" width="92" height="22" rx="6" fill="#FA6020" opacity=".9"/>'+
+  '<circle cx="250" cy="146" r="14" fill="#063341" opacity=".2"/><rect x="246" y="112" width="8" height="34" fill="#0F7B4F" opacity=".5"/><circle cx="250" cy="106" r="16" fill="#0F7B4F" opacity=".55"/></svg>';
+}
+var stack = $('#stack'), dots = $('#dots');
+SAMPLES.forEach(function(s,i){
+  var el = document.createElement('article'); el.className='pg'; el.dataset.pos = i;
+  el.setAttribute('aria-roledescription','slide'); el.setAttribute('aria-label', (i+1)+' of '+SAMPLES.length+': sample listing');
+  el.innerHTML = '<div class="pg-photo">'+roomArt(s.c,i)+
+    '<span class="tag ver"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-shield"/></svg>Team Verified</span>'+
+    '<span class="tag sample">Sample</span><span class="tag gen">'+esc(s.g)+'</span></div>'+
+    '<div class="pg-body"><h3>'+esc(s.name)+'</h3><p class="pg-loc"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>'+esc(s.zone)+' zone, Guwahati</p>'+
+    '<div class="pg-row"><p class="price"><small>Room rent from</small><b>₹'+s.from+'<span>/mo</span></b></p>'+
+    '<span class="beds"><svg class="ic ic-sm" aria-hidden="true"><use href="#i-bed"/></svg>'+s.beds+' bed'+(s.beds>1?'s':'')+' khaali</span></div>'+
+    '<div class="amen">'+s.am.map(function(a){return '<span>'+esc(a)+'</span>'}).join('')+'</div></div>';
+  stack.appendChild(el);
+  var d = document.createElement('button'); d.type='button'; d.setAttribute('aria-label','Show card '+(i+1));
+  d.addEventListener('click',function(){ show(i); stopAuto(); });
+  dots.appendChild(d);
+});
+var cards = stack.children, cur = 0, timer = null;
+function show(n){
+  cur = (n + cards.length) % cards.length;
+  for(var i=0;i<cards.length;i++){
+    var p = (i - cur + cards.length) % cards.length;
+    cards[i].dataset.pos = p;
+    cards[i].setAttribute('aria-hidden', p===0 ? 'false':'true');
+    dots.children[i].setAttribute('aria-current', p===0 ? 'true':'false');
+  }
+}
+var pauseBtn = $('#stackPause');
+function setPauseIcon(playing){
+  pauseBtn.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-'+(playing?'pause':'play')+'"/></svg>';
+  pauseBtn.setAttribute('aria-label', playing ? 'Pause card animation' : 'Play card animation');
+}
+function startAuto(){ stopAuto(); timer = setInterval(function(){ show(cur+1); }, 3400); setPauseIcon(true); }
+function stopAuto(){ if(timer){ clearInterval(timer); timer=null; } setPauseIcon(false); }
+pauseBtn.addEventListener('click',function(){ timer ? stopAuto() : startAuto(); });
+stack.addEventListener('click',function(){ show(cur+1); });
+show(0);
+if(!reduce) startAuto(); else setPauseIcon(false);
+
+/* marquee pause */
+var mq = $('#marquee'), mqBtn = $('#mqPause');
+function mqSet(paused){
+  mq.classList.toggle('paused', paused);
+  mqBtn.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-'+(paused?'play':'pause')+'"/></svg>';
+  mqBtn.setAttribute('aria-label', paused ? 'Play scrolling text' : 'Pause scrolling text');
+}
+mqBtn.addEventListener('click',function(){ mqSet(!mq.classList.contains('paused')); });
+if(reduce) mqSet(true);
+
+/* countdown */
+var T = new Date('2027-01-18T00:00:00+05:30').getTime();
+var pad = function(n){return (n<10?'0':'')+n};
+function tick(){
+  var d = Math.max(0, T - Date.now()), s = Math.floor(d/1000);
+  $('#cdD').textContent = Math.floor(s/86400);
+  $('#cdH').textContent = pad(Math.floor(s%86400/3600));
+  $('#cdM').textContent = pad(Math.floor(s%3600/60));
+  $('#cdS').textContent = pad(s%60);
+}
+tick(); setInterval(tick, 1000);
+
+/* ---- zones explorer ---- */
+var filter = 'All', tabs = $('#tabs'), zlist = $('#zlist'), zq = $('#zq');
+['All'].concat(SIDES).forEach(function(s){
+  var b = document.createElement('button'); b.type='button'; b.className='tab'; b.textContent = s==='All' ? 'Saare (44)' : s;
+  b.dataset.side = s; b.setAttribute('aria-pressed', s==='All');
+  b.addEventListener('click',function(){ setSide(s); });
+  tabs.appendChild(b);
+});
+function setSide(s){
+  filter = s;
+  tabs.querySelectorAll('.tab').forEach(function(t){ t.setAttribute('aria-pressed', t.dataset.side===s); });
+  document.querySelectorAll('.region').forEach(function(r){ r.setAttribute('aria-pressed', r.dataset.side===s); });
+  renderZones();
+}
+function norm(t){ return t.toLowerCase().replace(/[^a-z0-9]/g,''); }
+function renderZones(){
+  var q = norm(zq.value);
+  var list = Z.filter(function(z){
+    if(filter!=='All' && z.side!==filter) return false;
+    if(!q) return true;
+    return [z.name].concat(z.areas, z.near).some(function(a){ return norm(a).indexOf(q) > -1; });
+  });
+  zlist.innerHTML = '';
+  if(!list.length){
+    zlist.innerHTML = '<div class="empty">Ye area list mein nahi mila. Spelling check karo, ya paas ka bada area likho.</div>';
+  }
+  list.forEach(function(z){
+    var b = document.createElement('button'); b.type='button'; b.className='zc' + (q?' hit':'');
+    var sub = z.near.concat(z.areas).slice(0,3).join(', ');
+    b.innerHTML = '<span class="no">Z'+pad(z.no)+'</span><b>'+esc(z.name)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'<small>'+esc(z.side)+'</small>')+
+      (z.hub?'<svg class="ic star" aria-hidden="true"><use href="#i-star"/></svg>':'');
+    b.setAttribute('aria-label', z.name+' zone'+(z.hub?', student hub':'')+(sub?', '+sub:''));
+    b.addEventListener('click',function(){ openZone(z); });
+    zlist.appendChild(b);
+  });
+  $('#zcount').textContent = list.length + (list.length===1?' zone mila':' zones dikha rahe hain') + (filter!=='All' ? ' · ' + filter : '');
+}
+var zt; zq.addEventListener('input',function(){ clearTimeout(zt); zt = setTimeout(renderZones, 120); });
+var curZone = null;
+function openZone(z){
+  curZone = z;
+  $('#zoneSide').textContent = 'Z'+pad(z.no)+' · '+z.side + (z.hub?' · Student hub':'');
+  $('#zoneH').textContent = z.name + ' zone';
+  $('#zoneSub').textContent = 'Zone ke centre se lagbhag 1 km tak ka area.';
+  var areas = [z.name].concat(z.areas);
+  $('#zoneAreas').innerHTML = areas.map(function(a){return '<span>'+esc(a)+'</span>'}).join('');
+  $('#zoneNear').innerHTML = z.near.length ? '<b>Paas mein:</b> '+z.near.map(esc).join(', ') : '';
+  openDlg($('#zoneDlg'));
+}
+$('#zoneSearch').addEventListener('click',function(){
+  $('#zoneDlg').close(); if(curZone) sZone.value = curZone.name; openSoon();
+});
+
+/* map regions */
+var REG = [
+  {side:'North Bank', x:250,y:26, w:150},
+  {side:'West', x:24,y:188, w:120},
+  {side:'Central', x:176,y:182, w:130},
+  {side:'North-East', x:440,y:166, w:156},
+  {side:'East', x:360,y:256, w:120},
+  {side:'South', x:196,y:290, w:118},
+  {side:'Outskirts', x:496,y:320, w:126}
+];
+var svgNS = 'http://www.w3.org/2000/svg', mapSvg = $('#mapSvg');
+REG.forEach(function(r){
+  var n = Z.filter(function(z){return z.side===r.side}).length;
+  var g = document.createElementNS(svgNS,'g'); g.setAttribute('class','region'); g.setAttribute('tabindex','0'); g.setAttribute('role','button');
+  g.setAttribute('aria-pressed','false'); g.setAttribute('aria-label', r.side+', '+n+' zones'); g.dataset.side = r.side;
+  g.innerHTML = '<rect x="'+r.x+'" y="'+r.y+'" width="'+r.w+'" height="62" rx="18"/>'+
+    '<text x="'+(r.x+16)+'" y="'+(r.y+28)+'">'+esc(r.side)+'</text><text class="cnt" x="'+(r.x+16)+'" y="'+(r.y+48)+'">'+n+' zones</text>';
+  var act = function(){ setSide(filter===r.side ? 'All' : r.side); };
+  g.addEventListener('click', act);
+  g.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); act(); } });
+  mapSvg.appendChild(g);
+});
+renderZones();
+
+/* ---- wizard ---- */
+var COL = [
+  ['Gauhati University / AEC / ASTU','Jalukbari'],['Cotton University / Handique','Pan Bazaar'],['Pragjyotish College','Santipur'],
+  ['GMCH','Bhangagarh'],['B. Borooah College','Ulubari'],['Royal Global University','Betkuchi'],['GIMT','Azara'],
+  ['Dispur College / Secretariat','Dispur'],['Assam down town University','Panikhaiti'],['IIT Guwahati','North Guwahati'],
+  ['AIIMS Guwahati','Changsari'],['Coaching (Chandmari side)','Chandmari'],['Coaching (Beltola side)','Beltola'],['Six Mile / VIP Road office','Six Mile']
+];
+var W = {step:0, col:null, g:null, b:null};
+var wbody = $('#wbody'), wprog = $('#wprog');
+function optBtn(label, small, fn){
+  var b = document.createElement('button'); b.type='button'; b.className='opt';
+  b.innerHTML = esc(label) + (small?'<small>'+esc(small)+'</small>':'');
+  b.addEventListener('click', fn); return b;
+}
+function wRender(){
+  wbody.innerHTML = '';
+  wprog.style.width = (W.step>=3 ? 100 : (W.step+1)*33.3) + '%';
+  if(W.step===3){ return wResult(); }
+  var qs = ['Kahan padhte ya kaam karte ho?','PG kiske liye chahiye?','Mahine ka budget kitna hai?'];
+  var st = document.createElement('p'); st.className='wstep'; st.textContent = 'Sawaal '+(W.step+1)+' / 3';
+  var h = document.createElement('h3'); h.className='wq'; h.textContent = qs[W.step]; h.tabIndex = -1;
+  var o = document.createElement('div'); o.className='opts';
+  if(W.step===0){ COL.forEach(function(c){ o.appendChild(optBtn(c[0], c[1]+' zone ke paas', function(){ W.col=c; next(); })); }); }
+  if(W.step===1){ [['Boys',''],['Girls',''],['Anyone','Koi bhi chalega']].forEach(function(g){ o.appendChild(optBtn(g[0], g[1], function(){ W.g=g[0]; next(); })); }); }
+  if(W.step===2){ [['₹4,000 tak','Shared room'],['₹4,000 – 6,000','Double / triple'],['₹6,000 – 8,000','Single ya acchi suvidha'],['₹8,000 se zyada','Premium / flat']].forEach(function(b){ o.appendChild(optBtn(b[0], b[1], function(){ W.b=b[0]; next(); })); }); }
+  wbody.appendChild(st); wbody.appendChild(h); wbody.appendChild(o);
+  if(W.step>0){
+    var f = document.createElement('div'); f.className='wfoot';
+    var back = document.createElement('button'); back.type='button'; back.className='wback';
+    back.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-left"/></svg>Peeche';
+    back.addEventListener('click', function(){ W.step--; wRender(); focusQ(); });
+    f.appendChild(back); wbody.appendChild(f);
+  }
+}
+function focusQ(){ var h = wbody.querySelector('.wq'); if(h) h.focus({preventScroll:true}); }
+function next(){ W.step++; wRender(); focusQ(); }
+function wResult(){
+  var z = Z.filter(function(x){return x.name===W.col[1]})[0];
+  var alts = Z.filter(function(x){return x.side===z.side && x.name!==z.name}).sort(function(a,b){return Math.abs(a.no-z.no)-Math.abs(b.no-z.no)}).slice(0,3);
+  var d = document.createElement('div'); d.className='wres';
+  d.innerHTML = '<p class="wstep">Tumhara best zone</p><div class="big"><span class="pin"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><h3 tabindex="-1">'+esc(z.name)+'</h3></div>'+
+    '<p>'+esc(W.col[0])+' ke sabse paas. Launch pe hum <b style="color:#fff">'+esc(W.g)+'</b> aur <b style="color:#fff">'+esc(W.b)+'</b> wale PG yahin dikhayenge.</p>'+
+    '<p class="wstep" style="margin-top:18px">Paas ke zones bhi dekho</p><div class="alts"></div><div class="btns"></div>';
+  var al = d.querySelector('.alts');
+  alts.forEach(function(a){ var b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=a.name; b.addEventListener('click',function(){ openZone(a); }); al.appendChild(b); });
+  var bt = d.querySelector('.btns');
+  var s = document.createElement('button'); s.type='button'; s.className='btn btn-primary'; s.innerHTML='<svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>'+esc(z.name)+' ke PG';
+  s.addEventListener('click',function(){ sZone.value=z.name; $('#sFor').value = W.g; openSoon(); });
+  var r = document.createElement('button'); r.type='button'; r.className='btn btn-ghost'; r.textContent='Phir se karo';
+  r.addEventListener('click',function(){ W={step:0,col:null,g:null,b:null}; wRender(); focusQ(); });
+  bt.appendChild(s); bt.appendChild(r);
+  wbody.appendChild(d);
+  var h = d.querySelector('h3'); if(h) h.focus({preventScroll:true});
+}
+wRender();
+
+/* ---- reveal + count up ---- */
+function countUp(el){
+  var to = +el.dataset.count; if(reduce || !to) return;
+  var t0 = null, dur = 1100;
+  function f(t){ if(!t0) t0=t; var p = Math.min(1,(t-t0)/dur), e = 1-Math.pow(1-p,3); el.textContent = Math.round(to*e); if(p<1) requestAnimationFrame(f); }
+  requestAnimationFrame(f);
+}
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(e.target);
+    });
+  },{threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal, #checks').forEach(function(el){ io.observe(el); });
+} else {
+  document.querySelectorAll('.reveal, #checks').forEach(function(el){ el.classList.add('in'); });
+}
+
+/* ---- floating CTA ---- */
+var fab = $('#fab'), hero = $('.hero');
+function fabCheck(){ fab.classList.toggle('show', hero.getBoundingClientRect().bottom < 0); }
+window.addEventListener('scroll', fabCheck, {passive:true}); fabCheck();
+fab.addEventListener('click',function(){
+  window.scrollTo({top:0, behavior: reduce?'auto':'smooth'});
+  setTimeout(function(){ sZone.focus({preventScroll:true}); }, reduce?0:500);
+});
+
+$('#yr').textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
