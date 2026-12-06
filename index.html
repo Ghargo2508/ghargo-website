@@ -61,6 +61,14 @@ p{margin:0}
 .btn-line:hover{background:var(--navy);color:#fff}
 
 /* header */
+/* v4: download app bar (upar patti) */
+.dl-bar{background:var(--orange);color:var(--navy-ink);font-size:14px;line-height:1.35}
+.dl-bar .wrap{display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;min-height:46px;padding-top:6px;padding-bottom:6px;text-align:center}
+.dl-bar p{margin:0;font-weight:700;display:flex;align-items:center;gap:8px}
+.dl-bar p .ic{width:18px;height:18px;flex:none}
+.dl-bar .dl-btn{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 16px;border-radius:999px;background:var(--navy-ink);color:#fff;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap;transition:background .2s}
+.dl-bar .dl-btn:hover{background:var(--navy)}
+.dl-bar .dl-btn .ic{width:16px;height:16px}
 .top{position:sticky;top:0;z-index:50;background:rgba(4,34,44,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
 .top .wrap{display:flex;align-items:center;gap:12px;height:68px}
 .brand{display:flex;flex:none;align-items:center;text-decoration:none;--ink:#fff;--hole:var(--navy-deep)}
@@ -458,9 +466,18 @@ dialog[open]{animation:pop .45s var(--spring)}
     <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
     <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
   </defs>
 </svg>
+
+<!-- v4: download app bar — button seedha download.ghargo.in -->
+<div class="dl-bar" role="region" aria-label="Download the GharGo app">
+  <div class="wrap">
+    <p><svg class="ic" aria-hidden="true"><use href="#i-phone2"/></svg>Want to download the GharGo app?</p>
+    <a class="dl-btn" href="https://download.ghargo.in">Download app<svg class="ic" aria-hidden="true"><use href="#i-dl"/></svg></a>
+  </div>
+</div>
 
 <header class="top">
   <div class="wrap">
