@@ -1,0 +1,16 @@
+# GharGo
+
+> GharGo (ghargo.in) is a PG, room and flat finding app for Guwahati, Assam, India. Students and working people can search PGs, rooms, 1BHK and 2BHK flats by area, see rooms, rent and photos, and book a free visit directly with the owner. No broker fee.
+
+## About GharGo
+- Official website: https://ghargo.in
+- Web app: https://app.ghargo.in
+- City: Guwahati, Assam (more cities later)
+- Founder: Kamrul, a student from Assam, who faced the PG-finding problem himself
+- Free for students: no fee for searching or booking a visit
+- PG owners can list their PG for free
+- "Verified" badge is given only to PGs that the GharGo team has visited in person
+
+## Contact
+- Email: ghargo.app@gmail.com
+- WhatsApp: +91 8876374290
